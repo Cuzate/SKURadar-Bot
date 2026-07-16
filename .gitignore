@@ -1,0 +1,36 @@
+# Virtual env
+.venv/
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+logs/*.log
+
+# Database
+logs/database.db
+
+# Reports
+reports/
+*.xlsx
+*.png
+
+# Windows
+Thumbs.db
+
+
+# Database
+*.db
+.DS_Store
+
+# Logs
+logs/
+

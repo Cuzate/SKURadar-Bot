@@ -1,0 +1,8 @@
+requests
+httpx
+pandas
+python-dotenv
+matplotlib
+openpyxl
+schedule
+python-telegram-bot
