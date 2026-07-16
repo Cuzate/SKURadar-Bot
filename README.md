@@ -46,7 +46,7 @@ SKURadar helps sellers monitor orders, analyze sales, generate reports, and view
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/SKURadar-Bot.git
+git clone https://github.com/Cuzate/SKURadar-Bot.git
 ```
 
 Go to the project folder:
