@@ -26,12 +26,6 @@ SKURadar helps sellers monitor orders, analyze sales, generate reports, and view
 
 ---
 
-## 🖼 Screenshots
-
-> Screenshots will be added soon.
-
----
-
 ## ⚙️ Requirements
 
 - Python 3.12+
