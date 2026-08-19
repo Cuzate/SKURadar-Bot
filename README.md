@@ -1,4 +1,4 @@
-# 📊 SKURadar
+# 📊 SKURadar ( Rus.Edition )
 
 
 
